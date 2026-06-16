@@ -86,7 +86,7 @@ function PropertyDetailPage() {
             <img src={p.gallery[activeImg]} alt={`${p.title} — view ${activeImg + 1}`} width={1280} height={800} className="w-full h-full object-cover" />
           </div>
           <div className="flex md:flex-col gap-3">
-            {p.gallery.map((g, i) => (
+            {p.gallery.map((g: string, i: number) => (
               <button
                 key={i}
                 onClick={() => setActiveImg(i)}
@@ -142,7 +142,7 @@ function PropertyDetailPage() {
             <section className="py-8 border-b border-foreground/10">
               <h2 className="font-display text-2xl text-foreground mb-6">Amenities</h2>
               <ul className="grid grid-cols-2 md:grid-cols-3 gap-4">
-                {p.amenities.map((a) => (
+                {p.amenities.map((a: string) => (
                   <li key={a} className="flex items-center gap-3 text-sm text-foreground">
                     <span className="w-1.5 h-1.5 bg-accent shrink-0" />{a}
                   </li>
